@@ -1,4 +1,4 @@
-# AI miễn phí tạo video và tự động hóa bán hàng cho shop áo quần — bản cập nhật 01/11/2026
+# AI miễn phí tạo video và tự động hóa bán hàng cho shop áo quần — bản cập nhật 07/12/2026
 
 **Tác giả:** Manus AI  
 **Đối tượng:** Shop áo quần quy mô nhỏ và vừa tại Việt Nam  
@@ -154,3 +154,21 @@ Nếu shop muốn **thử nhiều video ngắn từ ảnh sản phẩm**, nên k
 [22] [Dreamina Pricing — Free option, credits và tính năng trả phí](https://dreamina.capcut.com/pricing/dreamina-price)  
 [23] [Adobe Firefly AI Video Generator](https://www.adobe.com/products/firefly/features/ai-video-generator.html)  
 [24] [Adobe Firefly Plans](https://www.adobe.com/products/firefly/plans.html)
+
+
+## 9. Công cụ thời trang mới rà soát ngày 07/12/2026
+
+| Công cụ | Trạng thái miễn phí đã kiểm tra | Phù hợp cho shop áo quần | Cảnh báo |
+|---|---|---|---|
+| **FASHN AI** | Bắt đầu miễn phí với 10 credits; gói Basic từ $19/tháng, 200 monthly credits và AI video 720p [25] | Agent chuyên ngành thời trang: product-to-model, virtual try-on, AI model, consistent model, product photos và fashion videos | Là công cụ tạo nội dung/hình ảnh/video thời trang, không phải chatbot tìm khách hay hệ thống tồn kho/COD |
+| **FashionDiffusion** | Trang công cụ có “Try for free”, nhưng trang giá công khai các gói trả phí: Starter $15/100 credits, Creator $35/320 credits, Pro $65/760 credits [26] [27] | Tạo fashion video từ một ảnh sản phẩm, nhiều chuyển động, bối cảnh và camera; có AI Ads Video Generator | Xếp là **free-to-try**, không phải Free vĩnh viễn; không tự tư vấn khách hoặc tạo đơn |
+
+### Cập nhật lựa chọn video thời trang
+
+Nếu shop cần **hình ảnh người mẫu và video thời trang chuyên nghiệp từ ảnh áo quần**, nên thử FASHN trước vì có 10 credits khởi đầu và agent hiểu ngữ cảnh thời trang. Nếu cần tạo nhiều biến thể video từ một ảnh sản phẩm, FashionDiffusion đáng thử trong giai đoạn dùng thử, nhưng cần dự trù phí nếu sản xuất thường xuyên. Hai công cụ này nên kết hợp với CapCut để thêm giá, size, màu và lời kêu gọi hành động.
+
+Cần phân biệt rõ: **FASHN và FashionDiffusion tạo nội dung**, còn **Manychat, Sapo Chatbot AI, HaraSocial, Haravan AI Chat và n8n** mới đảm nhiệm phần thu khách, tư vấn, lưu thông tin, đọc catalogue và kết nối quy trình đơn hàng. Không có công cụ video nào tự động thay thế kho và vận chuyển COD.
+
+[25] [FASHN AI — Fashion AI Agent và Pricing](https://fashn.ai/) · [Pricing](https://fashn.ai/pricing)  
+[26] [FashionDiffusion — AI Fashion Video](https://www.fashiondiffusion.ai/ai-fashion-video)  
+[27] [FashionDiffusion — Pricing](https://www.fashiondiffusion.ai/pricing)

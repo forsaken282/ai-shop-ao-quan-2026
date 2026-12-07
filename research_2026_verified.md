@@ -109,3 +109,24 @@ Nguồn: https://www.haravan.com/pages/phan-mem-quan-ly-chat-da-kenh-harasocial
 - Trang chính thức nêu gom Facebook, Messenger, Instagram, TikTok for Business, Zalo OA và Shopee Chat vào một giao diện.
 - Chatbot có thể trả lời giá, tồn kho, ưu đãi, thông số; tạo giỏ hàng; chốt trên bài viết, Reels và livestream; hỗ trợ thu thập thông tin khách và chia hội thoại cho nhân viên.
 - Đây là dịch vụ thương mại/trial, không phải Free vĩnh viễn.
+
+
+## Rà soát mới ngày 07/12/2026
+
+### FASHN AI — chuyên ngành thời trang
+Nguồn: https://fashn.ai/ ; https://fashn.ai/pricing
+- FASHN định vị là AI agent cho fashion e-commerce, hỗ trợ product photos, virtual try-on, AI models, consistent models, fashion videos và AI visibility.
+- Quy trình: tải ảnh sản phẩm/model hoặc dùng asset; mô tả tự nhiên về mẫu, dáng, bối cảnh; agent tạo biến thể và có thể biến ảnh thành video.
+- Gói bắt đầu miễn phí với 10 credits; gói Basic từ $19/tháng, 200 monthly credits và AI video 720p; gói trả phí có thêm credits/ngày/độ phân giải tùy gói.
+- Đây là công cụ tạo nội dung/visual thời trang, không phải chatbot tìm khách hay hệ thống COD/tồn kho.
+
+### FashionDiffusion — AI fashion video chuyên dụng
+Nguồn: https://www.fashiondiffusion.ai/ai-fashion-video ; https://www.fashiondiffusion.ai/pricing
+- Hỗ trợ upload ảnh sản phẩm, mô tả chuyển động và tạo fashion video; trang giới thiệu nêu tạo nhiều biến thể chuyển động, bối cảnh và camera từ một ảnh.
+- Trang giá công khai các gói trả phí: Starter $15/tháng với 100 credits/tháng; Creator $35 với 320 credits; Pro $65 với 760 credits; mỗi gói gồm AI videos 1080p và developer API.
+- Trang video có nút “Try for free”, nhưng trang giá không công bố gói Free định kỳ; vì vậy xếp FashionDiffusion là free-to-try, không gọi là Free vĩnh viễn.
+- Phù hợp làm video sản phẩm thời trang chuyên dụng, nhưng không tự tìm khách, tư vấn hay tạo đơn.
+
+### Kết luận cập nhật
+- Công cụ mới đáng thử cho nội dung thời trang: FASHN (10 credits miễn phí lúc bắt đầu) và FashionDiffusion (dùng thử, gói trả phí công khai).
+- Khi cần tự động bán hàng, vẫn phải ghép FASHN/FashionDiffusion với Manychat, Sapo Chatbot AI, HaraSocial, Haravan AI Chat hoặc workflow n8n/Zalo; các công cụ video không thay thế hệ thống tồn kho và đơn hàng.
