@@ -1,4 +1,4 @@
-# AI miễn phí tạo video và tự động hóa bán hàng cho shop áo quần — bản cập nhật 07/12/2026
+# AI miễn phí tạo video và tự động hóa bán hàng cho shop áo quần — bản cập nhật 10/12/2026
 
 **Tác giả:** Manus AI  
 **Đối tượng:** Shop áo quần quy mô nhỏ và vừa tại Việt Nam  
@@ -172,3 +172,12 @@ Cần phân biệt rõ: **FASHN và FashionDiffusion tạo nội dung**, còn **
 [25] [FASHN AI — Fashion AI Agent và Pricing](https://fashn.ai/) · [Pricing](https://fashn.ai/pricing)  
 [26] [FashionDiffusion — AI Fashion Video](https://www.fashiondiffusion.ai/ai-fashion-video)  
 [27] [FashionDiffusion — Pricing](https://www.fashiondiffusion.ai/pricing)
+
+
+## 10. Lựa chọn mới cho shop Shopify — Shopify Inbox
+
+**Shopify Inbox** là một lựa chọn mới đáng chú ý nếu shop áo quần đang dùng Shopify. Trang Shopify App Store hiển thị giá **Free** và mô tả đây là AI sales associate cho cửa hàng trực tuyến. Agent kết nối với catalogue, tồn kho và chính sách; khách có thể hỏi sản phẩm, nhận gợi ý, còn chủ shop có thể đặt giọng điệu, phong cách và quy tắc trả lời. Trang cũng hiển thị phân tích về đơn hàng được hỗ trợ và mức hài lòng của người mua, đồng thời liệt kê **tiếng Việt** trong các ngôn ngữ hỗ trợ. [28]
+
+Shopify Inbox phù hợp hơn Manychat khi shop đã có website Shopify và muốn AI tư vấn trực tiếp trên storefront. Tuy nhiên, đây không mặc định là hệ thống xử lý đơn Facebook, Zalo, TikTok Shop hoặc COD Việt Nam; nếu bán đa kênh vẫn cần HaraSocial, Sapo, Haravan hoặc tích hợp riêng.
+
+[28] [Shopify Inbox — AI sales associate, Free, catalogue, inventory và policies](https://apps.shopify.com/inbox)

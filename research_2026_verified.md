@@ -130,3 +130,12 @@ Nguồn: https://www.fashiondiffusion.ai/ai-fashion-video ; https://www.fashiond
 ### Kết luận cập nhật
 - Công cụ mới đáng thử cho nội dung thời trang: FASHN (10 credits miễn phí lúc bắt đầu) và FashionDiffusion (dùng thử, gói trả phí công khai).
 - Khi cần tự động bán hàng, vẫn phải ghép FASHN/FashionDiffusion với Manychat, Sapo Chatbot AI, HaraSocial, Haravan AI Chat hoặc workflow n8n/Zalo; các công cụ video không thay thế hệ thống tồn kho và đơn hàng.
+
+
+### Shopify Inbox — lựa chọn bán hàng Free cho shop Shopify
+Nguồn chính thức: https://apps.shopify.com/inbox
+- Trang Shopify App Store hiển thị Pricing: Free.
+- AI sales associate kết nối tự động với catalogue, inventory và policies; khách có thể hỏi và được gợi ý sản phẩm.
+- Có thể đặt tone, style và rules; có analytics về orders assisted và buyer satisfaction.
+- Hỗ trợ Vietnamese trong danh sách ngôn ngữ hiển thị trên trang App Store.
+- Phù hợp nếu shop dùng Shopify; không thay thế Facebook/Zalo/TikTok Shop native order flow tại Việt Nam nếu chưa có tích hợp.
